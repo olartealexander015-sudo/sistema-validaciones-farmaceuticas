@@ -1,0 +1,9 @@
+GUION DE SUSTENTACION (hasta 5 minutos)
+0:00-0:30 Presentación: Jaime Alexander Olarte Perez, Ingeniería Web CUN, proyecto individual.
+0:30-1:15 Problema: seguimiento disperso de equipos y calificaciones IQ/OQ/PQ. Objetivo: centralizar registros.
+1:15-2:00 Arquitectura: navegador, API REST Node.js y SQLite; explicar relación equipo-validaciones.
+2:00-3:15 Demo: crear equipo, registrar validación, actualizar estado y consultar resultados; mostrar vista móvil.
+3:15-4:15 Pruebas: ejecutar npm test y mostrar 11 pruebas exitosas, incluyendo 400, 404 y 409.
+4:15-4:45 Cloud: mostrar despliegue real SOLO si se realizó; de lo contrario presentar como propuesta pendiente, sin simular evidencia.
+4:45-5:00 Conclusiones y limitaciones del prototipo.
+Subir a YouTube público o no listado; comprobar acceso en ventana privada. Añadir URL al informe.
